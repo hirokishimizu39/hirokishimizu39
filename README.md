@@ -74,6 +74,14 @@ AIの力を最大限に引き出し、あらゆる人にその恩恵を行き渡
 - モデル選定とコスト設計ができる（品質を担保しながら、APIコストと性能のトレードオフを数字で判断する）
 - 本番の障害設計と運用ができる（障害が起きても、サービスを止めない設計）
 
+#### 仕事の憲法
+
+Guiding Principles が人生の憲法なら、こちらは仕事の憲法です。AI にもそのまま読ませています。
+
+- [仕事の憲法](https://github.com/hirokishimizu39/work-principles/blob/main/CLAUDE.md) — 根本の考え方（エントロピー・トレードオフ・責任）と、品質を保つ仕組み
+- [フロントエンドの憲法](https://github.com/hirokishimizu39/work-principles/blob/main/frontend/CLAUDE.md) — UI/UX の原則と進め方
+- [バックエンドの憲法](https://github.com/hirokishimizu39/work-principles/blob/main/backend/CLAUDE.md) — システム設計の原則と、トレードオフの決め方
+
 ### Will
 
 - 組織のAI品質を担保する（評価の型を、複数のプロダクトと組織へ横に展開する）
