@@ -1,6 +1,6 @@
 # 清水 宏樹
 
-最終更新：2026-12-03
+最終更新：2026-12-08
 
 **人とAIの可能性を探求しています**
 
@@ -80,7 +80,7 @@ AIの力を最大限に引き出し、あらゆる人にその恩恵を行き渡
 
 Guiding Principles が人生の憲法なら、こちらは仕事の憲法です。AI にもそのまま読ませています。
 
-- [仕事の憲法](https://github.com/hirokishimizu39/work-principles/blob/main/AGENTS.md) — 根本の考え方（エントロピー・トレードオフ・責任）と、品質を保つ仕組み
+- [仕事の憲法](https://github.com/hirokishimizu39/work-principles/blob/main/AGENTS.md) — 根本の考え方（エントロピー・トレードオフ・責任）と、最高品質・最高効率の両立を保つ仕組み
 - [フロントエンドの憲法](https://github.com/hirokishimizu39/work-principles/blob/main/frontend/AGENTS.md) — UI/UX の原則と進め方
 - [バックエンドの憲法](https://github.com/hirokishimizu39/work-principles/blob/main/backend/AGENTS.md) — システム設計の原則と、トレードオフの決め方
 
