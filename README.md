@@ -1,6 +1,6 @@
 # 清水 宏樹
 
-最終更新：2026-12-08
+最終更新：2026-12-16
 
 **人とAIの可能性を探求しています**
 
@@ -71,14 +71,13 @@ AIの力を最大限に引き出し、あらゆる人にその恩恵を行き渡
 
 ### Can — 今、提供できるもの
 
-- AI活用・AIプロダクトの企画・課題設定から、開発・リリース・運用・改善までを一気通貫で担える
-- LLMの品質評価の仕組みを設計し、運用できる（評価軸とルーブリックの設計、ゴールデンセット、回帰評価）
-- モデル選定とコスト設計ができる（品質を担保しながら、APIコストと性能のトレードオフを数字で判断する）
-- 本番の障害設計と運用ができる（障害が起きても、サービスを止めない設計）
+- AI活用・AIプロダクトの企画・課題設定から、開発・リリース・評価・運用・数値に基づく改善までを担える
+- LLMの品質評価の仕組みを設計し、運用できる
+- モデル選定とコスト設計ができる
 
 #### 仕事の憲法
 
-Guiding Principles が人生の憲法なら、こちらは仕事の憲法です。AI にもそのまま読ませています。
+Guiding Principles が人生の憲法であり、こちらは仕事の憲法です。
 
 - [仕事の憲法](https://github.com/hirokishimizu39/work-principles/blob/main/AGENTS.md) — 根本の考え方（エントロピー・トレードオフ・責任）と、最高品質・最高効率の両立を保つ仕組み
 - [フロントエンドの憲法](https://github.com/hirokishimizu39/work-principles/blob/main/frontend/AGENTS.md) — UI/UX の原則と進め方
@@ -105,4 +104,4 @@ Guiding Principles が人生の憲法なら、こちらは仕事の憲法です�
 
 [デイリーレポート](https://github.com/hirokishimizu39/daily_report)
 
-<sub>Guiding Principles と Values は、大尊敬する五常・アンド・カンパニー株式会社の [Guiding Principles and Values](https://gojo.co/guiding-principles-and-values-jp) を大部分拝借し、自分仕様に改訂したものです。</sub>
+<sub>※ Guiding Principles と Values は、尊敬する五常・アンド・カンパニー株式会社の [Guiding Principles and Values](https://gojo.co/guiding-principles-and-values-jp) を拝借し、自分仕様に編集したものです。</sub>
